@@ -14,6 +14,7 @@ __pycache__/
 # Autres
 .env
 data/
+cle_bigquery.json
 
 #MDP
 secrets.txt
